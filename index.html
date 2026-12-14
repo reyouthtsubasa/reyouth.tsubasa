@@ -53,6 +53,12 @@
       "dayOfWeek": ["Tuesday", "Wednesday", "Friday"],
       "opens": "11:00",
       "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Thursday"],
+      "opens": "11:00",
+      "closes": "15:00"
     }
   ],
   "priceRange": "¥",
@@ -2019,10 +2025,12 @@ a { text-decoration: none; }
                   <div class="days-row">
                     <span class="day-chip">火</span>
                     <span class="day-chip">水</span>
+                    <span class="day-chip">木</span>
                     <span class="day-chip">金</span>
                   </div>
                   <div class="time-big">11:00 〜 17:00</div>
-                  <p class="closed-note">月・木・土・日・祝はお休みです</p>
+                  <p class="closed-note">※木曜は15:00まで</p>
+                  <p class="closed-note">月・土・日・祝はお休みです</p>
                 </div>
               </div>
               <div class="info-row">
@@ -2589,10 +2597,12 @@ a { text-decoration: none; }
                 <div class="days-row">
                   <span class="day-chip">火</span>
                   <span class="day-chip">水</span>
+                  <span class="day-chip">木</span>
                   <span class="day-chip">金</span>
                 </div>
                 <div class="time-big">11:00 〜 17:00</div>
-                <p class="closed-note">月・木・土・日・祝はお休みです</p>
+                <p class="closed-note">※木曜は15:00まで</p>
+                <p class="closed-note">月・土・日・祝はお休みです</p>
               </div>
             </div>
             <div class="info-row">
@@ -2669,7 +2679,7 @@ a { text-decoration: none; }
       <div class="contact-form-card fi">
         <h2>お問い合わせフォーム</h2>
         <p>3営業日以内にご返信いたします。お急ぎの場合はお電話でどうぞ。<br>
-        <strong style="color:var(--c-ocean);">☎ 0467-58-6260</strong>（火・水・金 10〜17時）</p>
+        <strong style="color:var(--c-ocean);">☎ 0467-58-6260</strong>（火〜金 10〜17時、木は15時まで）</p>
 
         <form id="contactForm" action="https://formspree.io/f/xrergvql" method="POST">
           <div class="form-field">
@@ -2752,7 +2762,7 @@ a { text-decoration: none; }
         <li>📍 茅ヶ崎市浜竹4-1-88</li>
         <li>📞 0467-58-6260</li>
         <li style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">✉️ reyouth.tsubasa@gmail.com</li>
-        <li>🕐 火・水・金 11〜17時</li>
+        <li>🕐 火〜金 11〜17時（木は15時まで）</li>
         <li>
           <a href="https://www.instagram.com/reyouth_tsubasa/" target="_blank" rel="noopener"
             style="color:rgba(255,255,255,0.82);display:flex;align-items:center;gap:6px;text-decoration:none;">
@@ -2797,7 +2807,7 @@ const ARTICLES = {
       <h2>衣類の寄付受け付けを開始します</h2>
       <p>衣類の寄付をお受けしています。清潔な状態のもの、子供服も大歓迎です。汚れ・破れがひどいものはお断りしていますが、使用済みでも問題ありません。まずはご自宅の押し入れや衣装ケースを見渡してみてください。</p>
       <h2>ぜひお越しください</h2>
-      <p>営業日は <strong>火・水・金曜日、11:00〜17:00</strong> です。神奈川県茅ヶ崎市浜竹4-1-88にて、皆さまのご来店をお待ちしています。近くにお越しの際はぜひ立ち寄ってみてください。</p>
+      <p>営業日は <strong>火〜金曜日、11:00〜17:00（木曜は15:00まで）</strong> です。神奈川県茅ヶ崎市浜竹4-1-88にて、皆さまのご来店をお待ちしています。近くにお越しの際はぜひ立ち寄ってみてください。</p>
       <p>引き続き、REユース つばさをよろしくお願いいたします。</p>
     `
   },
